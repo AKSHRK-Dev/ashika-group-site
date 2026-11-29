@@ -11,7 +11,7 @@ SERVICES = [
             "kind": "サーバーホスティング",
             "lead": "Discord Bot や Web アプリ、定期実行のスクリプトなど、動かし続けたいプログラムの置き場所を月 30 円から提供しています。",
             "points": [
-                "大阪・北摂エリアのデータセンターで運用",
+                "大阪・北摂エリアで運用",
                 "1 か月単位の契約で、長い縛りはなし",
                 "Python・Node.js・Minecraft などをパネルから数クリックで",
             ],
@@ -20,7 +20,7 @@ SERVICES = [
             "kind": "Server hosting",
             "lead": "A home for programs that must keep running, such as Discord bots, web apps and scheduled scripts, from 30 yen a month.",
             "points": [
-                "Run in a data center in northern Osaka",
+                "Run in northern Osaka",
                 "Month-to-month plans, no long contracts",
                 "Python, Node.js, Minecraft and more in a few clicks",
             ],
@@ -319,7 +319,7 @@ T["ja-jp"].update({
     "tech_stats": [("5", "", "公開しているリポジトリ"), ("5", "分", "ごとにサーバーを計測"), ("1/2", "", "Linear 形式のディスク使用量"), ("30", "円", "サーバーは月額から")],
     "tech": [
         ("ashikanw", "サーバー設備", [
-            ("設置場所", "大阪府・北摂エリアのデータセンター"),
+            ("設置場所", "大阪府・北摂エリア"),
             ("動かせるもの", "Python、Node.js、Minecraft など。パネルから数クリックで用意できます。"),
         ]),
         ("storiamc", "サーバーソフトウェア", [
@@ -427,7 +427,7 @@ T["en-us"].update({
     "tech_stats": [("5", "", "open-source repositories"), ("5", " min", "between server checks"), ("1/2", "", "disk space with Linear"), ("30", " yen", "servers from, per month")],
     "tech": [
         ("ashikanw", "Server facilities", [
-            ("Location", "A data center in northern Osaka"),
+            ("Location", "Northern Osaka"),
             ("What runs", "Python, Node.js, Minecraft and more, set up in a few clicks in the panel."),
         ]),
         ("storiamc", "Server software", [
