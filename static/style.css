@@ -389,3 +389,7 @@ html[lang="en"] .hero-in { display: block; }
   .hero { min-height: 500px; }
   .hero-art, html[lang="en"] .hero-art { right: -7%; bottom: -11%; width: 120%; }
 }
+
+/* Cloudflare の表示（フッター）。画像は手を加えずにそのまま出す */
+.site-footer .cf { padding-block: 4px 12px; }
+.site-footer .cf img { display: block; width: auto; height: 52px; }

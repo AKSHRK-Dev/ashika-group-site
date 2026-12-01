@@ -120,6 +120,7 @@ def footer(lang, notes=()):
       <div><h2>{e(t['footer_group'])}</h2><p>{group}</p></div>
     </div>
   </div>
+  <div class="wrap cf"><img src="/assets/cloudflare-protected.jpg?v={BUILD}" alt="Protected and accelerated by Cloudflare services" width="828" height="271" loading="lazy"></div>
   <div class="wrap copy"><span>{e(t['rights'].format(y=datetime.now().year))}</span><a href="#top">{e(t['top_label'])}</a></div>
 </footer>"""
 
